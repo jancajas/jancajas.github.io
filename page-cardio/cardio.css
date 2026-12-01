@@ -1,0 +1,33 @@
+.cardio-doc main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: clamp(32px, 6vw, 70px) var(--gutter) 88px;
+}
+.cardio-doc .cardio-identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+.cardio-doc .cardio-identity img { border-radius: 12px; }
+.cardio-doc h1 { margin: 0 0 16px; font: clamp(52px, 8vw, 88px)/.98 var(--display); }
+.cardio-doc h2 { margin: 36px 0 10px; font: clamp(28px, 4vw, 36px)/1.15 var(--display); }
+.cardio-doc p { margin: 0 0 16px; }
+.cardio-doc .cardio-intro { font-size: 1.14rem; }
+.cardio-doc main a { color: #493657; text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.cardio-doc .cardio-contact {
+  margin-top: 32px;
+  padding: 20px 24px;
+  background: var(--field);
+  border-left: 3px solid #76547b;
+}
+.cardio-doc .cardio-contact h2 { margin-top: 0; }
+.cardio-doc .cardio-contact p { margin-bottom: 0; }
+.cardio-doc details { border-bottom: 1px solid var(--field); }
+.cardio-doc summary { padding: 13px 0; cursor: pointer; font-weight: 600; }
+.cardio-doc a[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+@media (max-width: 640px) {
+  .cardio-doc .site-nav { flex-wrap: wrap; gap: 14px; }
+  .cardio-doc .site-nav > div { gap: 20px; }
+}
