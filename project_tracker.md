@@ -136,3 +136,8 @@ All three theme studies and prior refinement source are committed in GitHub and 
 ### Grand Theft Cardio release pages
 
 - Added the Cardio support and privacy routes to the Pages build and sitemap. The app offers on-device workout logging, local backups and an optional StoreKit tip.
+
+### Grand Theft Cardio build 76 source download
+
+- [x] Stage the audited source archive for the existing `/page-cardio/` route. Verify the SHA-256 digest in the staged Pages artifact and preserve the current support and privacy pages.
+- App release status and public download verification are recorded in the Cardio release handoff. This website change publishes the build 76 source snapshot.

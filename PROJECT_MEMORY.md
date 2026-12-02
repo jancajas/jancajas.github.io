@@ -111,3 +111,5 @@ Branola publication verified: scoped commit `23049c8` pushed to master on 17 Nov
 - Product support: https://bighippolabs.com/page-cardio/support.html
 - Privacy policy: https://bighippolabs.com/page-cardio/privacy.html
 - Use the studio support address. The Cardio pages use the approved app icon and the studio’s shared typography.
+
+- The owner approved hosting the audited build 76 source archive on the existing BigHippo Labs website. Download: https://bighippolabs.com/page-cardio/grand-theft-cardio-1.4.5-build76-source.tar.gz. The download contains the source snapshot and license notices. The development repository stays private.
