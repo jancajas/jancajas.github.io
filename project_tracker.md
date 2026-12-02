@@ -141,3 +141,7 @@ All three theme studies and prior refinement source are committed in GitHub and 
 
 - [x] Stage the audited source archive for the existing `/page-cardio/` route. Verify the SHA-256 digest in the staged Pages artifact and preserve the current support and privacy pages.
 - App release status and public download verification are recorded in the Cardio release handoff. This website change publishes the build 76 source snapshot.
+
+### Grand Theft Cardio build 77 source download
+
+- [x] Stage the audited build 77 source archive for the in-app Source code link. Verified the staged GitHub Pages archive against the audited copy.
