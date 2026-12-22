@@ -117,7 +117,7 @@ Branola publication verified: scoped commit `23049c8` pushed to master on 17 Nov
 
 ## Multiple Timer — 20 December 2026
 
-- Owner-selected public name Multiple Timer; native iPhone and iPad project. Device-local timers and boards, keyboard-free 30-second duration steps with faster flicks, and an optional one-time Plus purchase for four materials, six additional dial skins and additional boards; Butter and Silver are free. The release is in preparation.
+- Owner-selected public name Multiple Timer; native iPhone and iPad project. Device-local timers and boards, keyboard-free 30-second duration steps with faster flicks, and an optional one-time Plus purchase for four materials, six additional dial skins; unlimited boards, Butter and Silver are free. The release is in preparation.
 - Local site draft uses the existing Warm Editorial shell, the owner-selected Siren Blue dial icon and genuine synthetic-data native simulator captures. Routes `/multiple-timer/`, `/multiple-timer/support.html`, `/multiple-timer/privacy.html`; existing studio support address. No App Store download link until public availability is verified.
 - Source evidence is the Multiple Timer `PMD.md`, `ARCHITECTURE.md`, native code and `docs/store-package/listing.md`. For privacy disclosures consult [Apple app privacy details](https://developer.apple.com/app-store/app-privacy-details/) and [App Store privacy information](https://www.apple.com/legal/privacy/data/en/app-store/). Final storefront identity, public contact operation and release candidate remain to be confirmed.
 

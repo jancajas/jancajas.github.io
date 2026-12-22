@@ -176,3 +176,5 @@ All three theme studies and prior refinement source are committed in GitHub and 
 ### Multiple Timer publication approval — 22 December 2026
 
 - [x] Owner authorized publication at `/multiple-timer/`. Verify the public build and HTTPS after deployment; retain the support and privacy routes and keep the App Store download action pending public release. Corrected the support Plus description to match ten premium skins.
+
+- [x] 22 December 2026: owner confirmed US$2.99 lifetime purchase for ten extra skins only. Updated the product and support copy to confirm all timing and board features are free. Verified the 82-file Pages build with both product and support wording. Live deployment verification pending.
