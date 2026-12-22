@@ -145,3 +145,34 @@ All three theme studies and prior refinement source are committed in GitHub and 
 ### Grand Theft Cardio build 77 source download
 
 - [x] Stage the audited build 77 source archive for the in-app Source code link. Verified the staged GitHub Pages archive against the audited copy.
+
+### Multiple Timer local release preparation — 20 December 2026
+
+- [x] Prepare product, support and privacy pages, homepage campaign, navigation, sitemap and Pages allowlist using the current `23f0103` master source. Use genuine simulator screenshots, existing studio art and shared typography. No App Store link until release.
+- [x] Build the scoped local site artifact. Previously built 56 files were byte-identical, except intended homepage and sitemap updates. All four affected HTML pages passed four viewport widths (320, 390, 768, 1440), local image loading, no horizontal overflow, mobile menu, screenshot dialog, support disclosure and no-JavaScript fallback.
+- [ ] Confirm final public identity, privacy disclosures against the signed binary, and mailbox operation. Publish through the separate authorized Pages release milestone and verify HTTPS routes.
+
+- [x] Refresh the local Multiple Timer product draft for the seven native dial skins. Added four genuine phone captures, revised the Plus offer and preserved the Warm Editorial gallery. Verified the 76-file isolated build, four responsive widths across the four affected pages, screenshot viewer, menu, disclosure and no-script fallback.
+
+- [x] Apply the owner-selected Siren Blue app icon to the local product draft.
+
+### Multiple Timer route review — 22 December 2026
+
+- [x] Rename the proposed route to `/multiple-timer/`, including support, privacy, canonical URLs, homepage navigation, sitemap and the Pages build allowlist. Refresh the 13 screenshot derivatives and show a fresh Silver first-launch capture.
+- [x] Verify the 77-file Pages artifact from the revised patch. All 93 local links and 11 sitemap URLs resolved; four routes passed at 320, 390, 768 and 1440 px, including menu, screenshot viewer, support disclosure and no-script navigation.
+- [x] Owner reviewed and approved publication of the revised white design on 22 December 2026.
+
+- [x] Add a rotating product hero showing all twelve real native timer skins. Verified 12-slide cycling, wraparound, keyboard navigation, pause/resume, hover pause, image enlargement, responsive widths, reduced motion and no-script Silver fallback.
+
+### White Multiple Timer product page — 22 December 2026
+
+- [x] Run current Taste Skill 2.6 (`bada7b7`) for the white, product-led design. Review the owner-linked Timer product page, take the showcase direction and use the supplied, licensed Instrument Sans. Keep the site concise with four content groups and authentic screenshots.
+- [x] Fix carousel layout motion and remove the visible play/pause button. Chrome and WebKit measured 0 px displacement of the heading, frame, controls and following content through all twelve transitions at 1440 px and repeated transitions at 320, 390, 768 and 1859 px. Manual navigation, hover pause, keyboard controls, enlargement, reduced motion and no-script fallback passed.
+- [x] Taste Skill final `look.mjs --full` completed with zero FIX findings across 1440, 1024, 768, 390 and 320 px. The depth review is acknowledged because the owner specifically requested a succinct page. The reported desktop scroll length dropped from 4736 to 1981 px.
+- [x] Owner approved the revised cache-corrected local preview for production deployment on 22 December 2026.
+
+- [x] Correct a Safari stale-asset preview mismatch reported by the owner. Added content-version query strings to every reference to the product stylesheet, font stylesheet and carousel script, and set the temporary local server to return no-store headers. WebKit at 1113 × 1161 received the versioned files with HTTP 200 and showed a white background, Instrument Sans, a 290 × 631 px screenshot frame and unchanged heading/frame geometry during the crossfade.
+
+### Multiple Timer publication approval — 22 December 2026
+
+- [x] Owner authorized publication at `/multiple-timer/`. Verify the public build and HTTPS after deployment; retain the support and privacy routes and keep the App Store download action pending public release. Corrected the support Plus description to match ten premium skins.

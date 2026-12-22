@@ -114,3 +114,19 @@ Branola publication verified: scoped commit `23049c8` pushed to master on 17 Nov
 
 - The owner approved hosting the audited build 76 source archive on the existing BigHippo Labs website. Download: https://bighippolabs.com/page-cardio/grand-theft-cardio-1.4.5-build76-source.tar.gz. The download contains the source snapshot and license notices. The development repository stays private.
 - iOS and iPadOS 1.4.5 (77) references https://bighippolabs.com/page-cardio/grand-theft-cardio-1.4.5-build77-source.tar.gz from Settings → About & updates. Retain the separately versioned build 76 source archive.
+
+## Multiple Timer — 20 December 2026
+
+- Owner-selected public name Multiple Timer; native iPhone and iPad project. Device-local timers and boards, keyboard-free 30-second duration steps with faster flicks, and an optional one-time Plus purchase for four materials, six additional dial skins and additional boards; Butter and Silver are free. The release is in preparation.
+- Local site draft uses the existing Warm Editorial shell, the owner-selected Siren Blue dial icon and genuine synthetic-data native simulator captures. Routes `/multiple-timer/`, `/multiple-timer/support.html`, `/multiple-timer/privacy.html`; existing studio support address. No App Store download link until public availability is verified.
+- Source evidence is the Multiple Timer `PMD.md`, `ARCHITECTURE.md`, native code and `docs/store-package/listing.md`. For privacy disclosures consult [Apple app privacy details](https://developer.apple.com/app-store/app-privacy-details/) and [App Store privacy information](https://www.apple.com/legal/privacy/data/en/app-store/). Final storefront identity, public contact operation and release candidate remain to be confirmed.
+
+- 22 December 2026: owner selected the clean `/multiple-timer/` route and requested a local review before publication. Updated product, support and privacy canonical URLs and sitemap; refreshed genuine screenshots using the verified version 1.0.0 (4) simulator captures. Silver is the default product-page hero. The homepage retains the verified Butter material capture.
+
+- 22 December 2026: owner requested the product-page hero display a rolling selection of all twelve skins. Implemented a local screenshot slideshow with automatic rotation, manual controls, pause and reduced-motion support. Uses the genuine build 4 simulator screenshots; first slide is Silver.
+
+- 22 December 2026: owner requested a white, more succinct product page, using the visual-first presentation of https://notbor.ing/product/timer as layout inspiration and current Taste Skill 2.6. Adapted the showcase draw with existing studio navigation, locally licensed Instrument Sans and authentic app screenshots. The hero uses a fixed-ratio picture frame with two absolute image layers; only opacity changes. Removed the slideshow play/pause control; arrows suspend autoplay, hovering and focus hold the current image.
+
+- 22 December 2026: Safari retained the old product stylesheet while receiving revised markup in a local review. Version product CSS/JS/typography references with content digests whenever they change; serve the local preview with no-store to prevent mixed versions.
+
+- 22 December 2026: owner approved publishing the reviewed white Multiple Timer product page at `/multiple-timer/`, with the matching support and privacy pages. The public app download link remains off while the release is in preparation.

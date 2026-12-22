@@ -1,0 +1,164 @@
+.multitimer-product {
+  background: #fff;
+  grid-template-columns: 1fr 1fr;
+}
+.multitimer-product .screenshot-link { justify-self: center; }
+.multitimer-product img { max-height: 530px; border-radius: 25px; }
+
+.multitimer-page, .multitimer-doc {
+  --paper: #fff;
+  --ink: #171717;
+  --accent: #1d2529;
+  --field: #f5f5f5;
+  background: #fff;
+}
+.multitimer-page .site-nav, .multitimer-doc .site-nav {
+  max-width: 1440px;
+  margin: 0 auto;
+  background: #fff;
+}
+.multitimer-page footer, .multitimer-doc footer { background: #fff; border-top: 1px solid #e8e8e8; }
+.multitimer-page h1, .multitimer-page h2 {
+  font-family: "Instrument Sans", Switzer, sans-serif;
+  font-weight: 600;
+  letter-spacing: -.028em;
+  text-wrap: pretty;
+}
+.multitimer-page main {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(24px, 5vw, 72px);
+}
+.multitimer-page .app-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+  background: #fff;
+  padding: clamp(24px, 3.8vw, 54px) 0 clamp(54px, 7vw, 96px);
+}
+.multitimer-page .hero-copy { min-width: 0; max-width: 540px; }
+.app-icon { width: 64px; height: 64px; border-radius: 15px; margin-bottom: 26px; }
+.multitimer-page .app-hero h1 { font-size: clamp(62px, 7.5vw, 108px); line-height: .98; margin-bottom: 25px; }
+.multitimer-page .app-hero .hero-summary { font-size: clamp(21px, 2.3vw, 30px); line-height: 1.35; max-width: 28ch; margin-bottom: 26px; }
+.multitimer-page .app-hero .platform-note { font-size: 15px; color: #626262; margin-bottom: 22px; }
+.multitimer-page .app-hero .release-status { margin-top: 16px; margin-bottom: 0; font-size: 14px; color: #626262; }
+.multitimer-page .button { border-radius: 5px; font-weight: 600; }
+
+/* A fixed-ratio frame owns layout; neither image contributes to its size. */
+.multitimer-page .skin-showcase {
+  justify-self: center;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  width: min(100%, 290px);
+  min-width: 0;
+}
+.multitimer-page .skin-picture {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 660 / 1435;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 30px;
+  background: #e5e5e5;
+  contain: layout paint;
+}
+.multitimer-page .skin-picture > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border-radius: 0;
+  object-fit: contain;
+  transform: none;
+  transition: none;
+}
+.multitimer-page .skin-picture > img[hidden] { display: none; }
+.skin-picture .skin-outgoing { pointer-events: none; }
+/* The skin fade is the only entrance motion on this product page. */
+.multitimer-page .arrived { animation: none; }
+.skin-controls {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+}
+.skin-controls[hidden] { display: none; }
+.skin-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #bababa;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+  font-size: 19px;
+  line-height: 1;
+}
+.skin-controls button:hover { background: #f5f5f5; }
+.skin-name { text-align: center; font-size: 15px; font-weight: 600; line-height: 1.2; }
+
+.multitimer-page .feature-spread {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 56px);
+  padding: 0 0 clamp(54px, 7vw, 100px);
+}
+.feature-spread article { min-width: 0; }
+.feature-visual, .mode-visual, .plus-visual {
+  background: #f5f5f5;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(10px, 2vw, 22px);
+  padding: clamp(22px, 3.5vw, 45px);
+  overflow: hidden;
+}
+.feature-visual img { width: auto; max-height: 410px; border-radius: 18px; }
+.multitimer-page .feature-spread h2 { font-size: clamp(30px, 3.3vw, 45px); line-height: 1.08; margin: 24px 0 10px; }
+.multitimer-page .feature-spread p, .mode-copy p, .plus-copy p { color: #4f4f4f; font-size: 18px; max-width: 43ch; }
+.modes-section, .plus-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 76px);
+  padding-bottom: clamp(54px, 7vw, 100px);
+}
+.plus-section { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.mode-visual a, .plus-visual a { flex: 1 1 0; min-width: 0; max-width: 180px; }
+.mode-visual img, .plus-visual img { border-radius: 14px; width: 100%; }
+.multitimer-page .mode-copy h2, .multitimer-page .plus-copy h2 { font-size: clamp(32px, 4vw, 54px); margin-bottom: 17px; line-height: 1.08; }
+.plus-copy .text-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+
+.multitimer-doc .identity { display: flex; align-items: center; gap: 12px; font: 600 18px/1.3 Switzer, sans-serif; }
+.multitimer-doc .identity img { border-radius: 12px; }
+.multitimer-doc main { max-width: 900px; margin: auto; padding: 45px var(--gutter) 85px; }
+.multitimer-doc h1 { margin: 30px 0 24px; font-size: clamp(42px, 7vw, 76px); }
+.multitimer-doc h2 { font-size: clamp(26px, 4vw, 36px); margin: 42px 0 16px; }
+.multitimer-doc p, .multitimer-doc li { max-width: 72ch; margin-bottom: 18px; }
+.multitimer-doc main a:not(.identity) { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.multitimer-doc details { border-top: 1px solid #dedede; }
+.multitimer-doc summary { font-weight: 600; font-size: 18px; }
+.multitimer-doc ul { padding-left: 24px; }
+.multitimer-doc .date { color: #626262; font-size: 15px; }
+@media (max-width: 760px) {
+  .multitimer-product .screenshot-link { align-self: center; }
+  .multitimer-product img { max-height: 460px; width: auto; }
+  .multitimer-page .app-hero { grid-template-columns: 1fr; gap: 38px; }
+  .multitimer-page .app-hero h1 { font-size: clamp(55px, 12vw, 78px); }
+  .multitimer-page .skin-showcase { width: min(100%, 250px); }
+  .multitimer-page .feature-spread, .modes-section, .plus-section { grid-template-columns: 1fr; }
+  .plus-section .plus-copy { order: -1; }
+  .feature-spread article + article { margin-top: 22px; }
+  .feature-visual img { max-height: 360px; max-width: 100%; }
+  .multitimer-doc main { padding-top: 28px; }
+}
