@@ -4,9 +4,13 @@ Last researched: 2026-10-30. This file stores durable references; current work l
 
 ## Purpose and owner preferences
 
-BigHippo Labs is a small independent software studio’s website. The owner requested a major redesign using [Leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill), with less generic AI styling, and wants visual directions to choose from before the final redesign. Show actual products and concrete benefits. Preserve app identities. Owner approved the studio structure and icon A, then selected **Warm Editorial** from `docs/redesign/theme-studies/` on 2026-10-31; use that current visual direction and retain every alternative preview.
+BigHippo Labs is a small independent software studio’s website. The owner requested a major redesign using [Leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill), with less generic AI styling, and wants visual directions to choose from before the final redesign. Show actual products and concrete benefits. Preserve app identities. Owner approved the studio structure and icon A, then selected **Warm Editorial** from `docs/redesign/theme-studies/` on 2026-10-31; retain all of those previews as historical references.
 
-## Owner direction — revised after concept review
+## Approved five-app gallery — 23 December 2026
+
+The owner approved the white, concise [Multiple Timer](https://bighippolabs.com/multiple-timer/) style across the whole site, with [Not Boring](https://notbor.ing/) as a reference. Use a small studio mark, a visual listing for every app, and real screenshots with a short description per product. The homepage, five product pages, [support directory](https://bighippolabs.com/support/) and legal pages share `src/css/apps.css` and the licensed Instrument Sans in `multiple-timer/font.css`. Keep the previous design studies available. Preserve direct source archive and review media routes under `page-cardio/`.
+
+## Earlier owner direction — revised after concept review
 
 - Present the studio without the owner’s personal name. Use “a small independent software studio” or similar niche-studio language in all public-facing copy. Repo paths and source URLs remain factual references.
 - Ghost Reader and Sonar must have distinct homepage sections, each with its own name, benefit, imagery, and link to its dedicated page. Do not combine them into a shared audio-product hero or imply a suite.
@@ -20,8 +24,8 @@ BigHippo Labs is a small independent software studio’s website. The owner requ
 - GitHub: https://github.com/jancajas/jancajas.github.io
 - Local: `/Users/jan/sources/bighippolabs`
 - Plain HTML, CSS and JavaScript; no package/build system. Keep this unless a real requirement justifies changing it.
-- Homepage: `index.html`, `src/css/style.css`, `src/js/main.js`.
-- Product routes: `/page-ghostreader/`, `/page-sonar/`.
+- Homepage: `index.html`, `src/css/apps.css`. Product screenshot viewer: `src/js/main.js`.
+- Product routes: `/multiple-timer/`, `/page-ghostreader/`, `/page-branola/`, `/page-cardio/`, `/page-sonar/`.
 - Existing privacy/terms routes in both product folders and Sonar support route must survive the redesign. App Store listings link to them.
 - `.github/workflows/static.yml` builds `_site` using `scripts/build-site.sh` and deploys that artifact on pushes to `master`. Project notes and design studies are excluded from hosting; they are still visible in the GitHub repository.
 - Existing contact: `hello@bighippolabs.com`; support pages use `support@bighippolabs.com`. Mailbox operation has not been tested.

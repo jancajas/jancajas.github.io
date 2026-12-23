@@ -3,8 +3,8 @@
   if (!showcase) return;
 
   const skins = [
-    ['Silver', '14-silver.webp'],
     ['Butter', '01-butter.webp'],
+    ['Silver', '14-silver.webp'],
     ['Siren Blue', '11-siren-blue.webp'],
     ['Chrome', '04-chrome.webp'],
     ['Siren Red', '12-siren-red.webp'],

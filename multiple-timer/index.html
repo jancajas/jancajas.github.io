@@ -1,73 +1,172 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Multiple Timer | BigHippo Labs</title>
-  <meta name="description" content="A tactile, keyboard-free timer for iPhone and iPad. Set time with a flick, run multiple countdowns and organize routines.">
-  <link rel="canonical" href="https://bighippolabs.com/multiple-timer/">
-  <link rel="icon" href="assets/icon.png" type="image/png">
-  <meta property="og:title" content="Multiple Timer | BigHippo Labs">
-  <meta property="og:description" content="A tactile, keyboard-free timer for iPhone and iPad. Set time with a flick, run multiple countdowns and organize routines.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://bighippolabs.com/multiple-timer/">
-  <meta property="og:image" content="https://bighippolabs.com/multiple-timer/assets/14-silver.webp">
-  <link rel="stylesheet" href="/src/css/style.css">
-  <link rel="stylesheet" href="font.css?v=ade148bbea3d">
-  <link rel="stylesheet" href="multiple-timer.css?v=1d802604e7c2">
-</head>
-<body class="multitimer-page">
-  <a class="skip" href="#main">Skip to content</a>
-  <nav class="site-nav" aria-label="Main navigation">
-    <a class="wordmark" href="/"><img class="brand-icon" src="/src/images/hippo-mark.png" width="38" height="38" alt="">BigHippo Labs</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links" hidden>Menu</button>
-    <div id="site-links"><a href="index.html" aria-current="page">Multiple Timer</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
-  </nav>
-  <main id="main">
-    <header class="app-hero" id="skins">
-      <div class="hero-copy">
-        <img class="app-icon" src="assets/icon.png" width="64" height="64" alt="">
-        <h1>Multiple<br>Timer</h1>
-        <p class="hero-summary">Set time with a flick. Run several timers at once.</p>
-        <p class="platform-note">For iPhone and iPad · iOS 26 or later</p>
-        <div class="actions"><a class="button" href="#features">See how it works</a></div>
-        <p class="release-status">Release in preparation.</p>
-      </div>
-      <div class="skin-showcase" data-skin-showcase role="region" aria-label="Timer skin previews">
-        <a class="screenshot-link skin-picture" href="assets/14-silver.webp" aria-label="Enlarge screenshot: Silver timer skin" data-screenshot>
-          <img class="hero-image" fetchpriority="high" src="assets/14-silver.webp" width="660" height="1435" alt="Silver dial with a 05:00 countdown, duration ruler and timer dock">
-          <img class="skin-outgoing" width="660" height="1435" src="assets/14-silver.webp" alt="" aria-hidden="true" hidden>
-        </a>
-        <div class="skin-controls" hidden>
-          <button type="button" data-skin-prev aria-label="Previous skin"><span aria-hidden="true">←</span></button>
-          <span class="skin-name" data-skin-name aria-live="off">Silver</span>
-          <button type="button" data-skin-next aria-label="Next skin"><span aria-hidden="true">→</span></button>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Multiple Timer · BigHippo Labs</title>
+    <meta
+      name="description"
+      content="A tactile, keyboard-free timer for iPhone and iPad. Set time with a flick, run multiple countdowns and organize routines."
+    />
+    <link rel="canonical" href="https://bighippolabs.com/multiple-timer/" />
+    <meta property="og:title" content="Multiple Timer · BigHippo Labs" />
+    <meta
+      property="og:description"
+      content="A tactile, keyboard-free timer for iPhone and iPad. Set time with a flick, run multiple countdowns and organize routines."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bighippolabs.com/multiple-timer/" />
+    <meta property="og:image" content="https://bighippolabs.com/multiple-timer/assets/14-silver.webp" />
+    <link rel="stylesheet" href="/multiple-timer/font.css?v=ade148bbea3d" />
+    <link rel="stylesheet" href="/src/css/apps.css?v=bf15da38aa46" />
+    <link rel="icon" href="/src/images/hippo-small.png" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="/"
+          ><img src="/src/images/hippo-small.png" alt="" width="34" height="34" />BigHippo Labs</a
+        >
+        <nav class="nav" aria-label="Site"><a href="/">Apps</a><a href="/support/">Support</a></nav>
+      </header>
+      <main id="main">
+        <nav class="subnav" aria-label="Product">
+          <a href="/">← All apps</a><span class="current">Multiple Timer</span
+          ><a href="/multiple-timer/support.html">Support</a
+          ><a href="/multiple-timer/privacy.html">Privacy</a>
+        </nav>
+        <section class="hero">
+          <div class="hero-copy">
+            <img class="icon" src="/multiple-timer/assets/icon.webp" alt="" width="48" height="48" />
+            <h1>Multiple Timer</h1>
+            <p class="intro">
+              Run multiple timers side by side. Organize them into boards and make each one your own.
+            </p>
+            <span class="button soon">Coming soon</span>
+            <div class="platform">iPhone & iPad</div>
+          </div>
+          <div
+            class="hero-art carousel"
+            style="--tone: #f5f0d9"
+            id="skins"
+            data-skin-showcase
+            role="region"
+            aria-label="Timer skin previews"
+          >
+            <a
+              href="assets/01-butter.webp"
+              class="skin-picture"
+              data-screenshot
+              aria-label="Enlarge screenshot: Butter timer skin"
+            >
+              <img
+                class="phone hero-image"
+                src="assets/01-butter.webp"
+                alt="Butter skin on the Multiple Timer countdown screen"
+              />
+              <img class="phone skin-outgoing" src="assets/01-butter.webp" alt="" hidden />
+            </a>
+            <div class="carousel-controls skin-controls" hidden>
+              <button type="button" data-skin-prev aria-label="Previous skin">‹</button>
+              <span data-skin-name aria-live="off">Butter</span>
+              <button type="button" data-skin-next aria-label="Next skin">›</button>
+            </div>
+          </div>
+        </section>
+        <section class="features" id="features">
+          <h2 class="section-title">What you can do</h2>
+          <div class="feature-grid">
+            <article class="feature">
+              <a
+                class="feature-art"
+                style="--tone: #f5f0d9"
+                href="/multiple-timer/assets/02-boards.webp"
+                data-screenshot
+                ><img
+                  loading="lazy"
+                  class="phone"
+                  src="/multiple-timer/assets/02-boards.webp"
+                  alt="Multiple Timer Boards screen"
+              /></a>
+              <h3>A board for everything</h3>
+              <p>Keep cooking, workout, and focus timers in their own spaces.</p>
+            </article>
+            <article class="feature">
+              <a
+                class="feature-art"
+                style="--tone: #f5f0d9"
+                href="/multiple-timer/assets/03-editor.webp"
+                data-screenshot
+                ><img
+                  loading="lazy"
+                  class="phone"
+                  src="/multiple-timer/assets/03-editor.webp"
+                  alt="Multiple Timer Editor screen"
+              /></a>
+              <h3>Set it your way</h3>
+              <p>Choose durations, repeat timers, count up, or count down.</p>
+            </article>
+            <article class="feature">
+              <a
+                class="feature-art"
+                style="--tone: #f5f0d9"
+                href="/multiple-timer/assets/05-punch.webp"
+                data-screenshot
+                ><img
+                  loading="lazy"
+                  class="phone"
+                  src="/multiple-timer/assets/05-punch.webp"
+                  alt="Multiple Timer Punch screen"
+              /></a>
+              <h3>Make it yours</h3>
+              <p>Give your timers a personality with a collection of skins.</p>
+            </article>
+          </div>
+        </section>
+        <section class="access" id="plus">
+          <h2>Get started</h2>
+          <p>
+            All core timers and boards are free, with two included skins. A one-time purchase unlocks ten
+            additional skins.
+          </p>
+        </section>
+        <section class="more">
+          <h2>More apps</h2>
+          <div class="more-grid">
+            <a class="more-link" href="/page-ghostreader/"
+              ><img
+                class="icon"
+                src="/page-ghostreader/screenshots/icon.webp"
+                alt=""
+                width="48"
+                height="48"
+              /><span>Ghost Reader</span><span class="arrow" aria-hidden="true">↗</span></a
+            ><a class="more-link" href="/page-branola/"
+              ><img class="icon" src="/page-branola/assets/icon.webp" alt="" width="48" height="48" /><span
+                >Branola</span
+              ><span class="arrow" aria-hidden="true">↗</span></a
+            ><a class="more-link" href="/page-cardio/"
+              ><img class="icon" src="/page-cardio/icon.webp" alt="" width="48" height="48" /><span
+                >Grand Theft Cardio</span
+              ><span class="arrow" aria-hidden="true">↗</span></a
+            ><a class="more-link" href="/page-sonar/"
+              ><img class="icon" src="/page-sonar/assets/icon.webp" alt="" width="48" height="48" /><span
+                >Sonar</span
+              ><span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <span>© BigHippo Labs</span>
+        <div class="footlinks">
+          <a href="/multiple-timer/support.html">Support</a><a href="/multiple-timer/privacy.html">Privacy</a
+          ><a href="mailto:hello@bighippolabs.com">Contact</a>
         </div>
-      </div>
-    </header>
-    <section class="feature-spread" id="features" aria-label="Timer features">
-      <article>
-        <div class="feature-visual"><a class="screenshot-link" href="assets/03-editor.webp" data-screenshot><img loading="lazy" src="assets/03-editor.webp" width="660" height="1435" alt="Timer editor with a swipe-adjustable duration and presets"></a></div>
-        <h2>Flick to set.</h2>
-        <p>Swipe in 30-second steps or flick through minutes. Tap to start.</p>
-      </article>
-      <article>
-        <div class="feature-visual"><a class="screenshot-link" href="assets/02-boards.webp" data-screenshot><img loading="lazy" src="assets/02-boards.webp" width="660" height="1435" alt="Board with independent timers and upper-right controls"></a></div>
-        <h2>Time more than one thing.</h2>
-        <p>Run independent timers and organize them into boards for everyday routines.</p>
-      </article>
-    </section>
-    <section class="modes-section" aria-labelledby="tools-heading">
-      <div class="mode-copy"><h2 id="tools-heading">Every kind of timer.</h2><p>Countdowns, Pomodoro, intervals, stopwatch, counter and clock. Keep your history and back up your boards.</p></div>
-      <div class="mode-visual"><a class="screenshot-link" href="assets/08-pomodoro.webp" data-screenshot><img loading="lazy" src="assets/08-pomodoro.webp" width="660" height="1435" alt="Pomodoro focus session in progress"></a><a class="screenshot-link" href="assets/09-stopwatch.webp" data-screenshot><img loading="lazy" src="assets/09-stopwatch.webp" width="660" height="1435" alt="Stopwatch paused with a lap recorded"></a></div>
-    </section>
-    <section class="plus-section" id="plus" aria-labelledby="plus-heading">
-      <div class="plus-visual"><a class="screenshot-link" href="assets/01-butter.webp" data-screenshot><img loading="lazy" src="assets/01-butter.webp" width="660" height="1435" alt="Butter countdown skin"></a><a class="screenshot-link" href="assets/11-siren-blue.webp" data-screenshot><img loading="lazy" src="assets/11-siren-blue.webp" width="660" height="1435" alt="Siren Blue countdown skin"></a><a class="screenshot-link" href="assets/06-jelly.webp" data-screenshot><img loading="lazy" src="assets/06-jelly.webp" width="660" height="1435" alt="Jelly countdown skin"></a></div>
-      <div class="plus-copy"><h2 id="plus-heading">Make it yours.</h2><p>Silver and Butter are free. Unlock ten more skins with a one-time purchase. All timer features and boards are free.</p><a href="#skins" class="text-link">Explore all twelve skins ↑</a></div>
-    </section>
-  </main>
-  <footer><span>© 2026 BigHippo Labs</span><a href="index.html">Multiple Timer</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="mailto:support@bighippolabs.com">Contact</a></footer>
-  <script src="/src/js/main.js"></script>
-  <script src="skin-showcase.js?v=637249290011"></script>
-</body>
+      </footer>
+    </div>
+    <script src="/src/js/main.js?v=7f2b0d71cd8a"></script>
+    <script src="/multiple-timer/skin-showcase.js?v=a193b1cdceff"></script>
+  </body>
 </html>

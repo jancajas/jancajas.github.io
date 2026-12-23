@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://bighippolabs.com/</loc></url>
-<url><loc>https://bighippolabs.com/page-ghostreader/</loc></url>
-<url><loc>https://bighippolabs.com/page-sonar/</loc></url>
-<url><loc>https://bighippolabs.com/page-branola/</loc></url>
-<url><loc>https://bighippolabs.com/page-branola/support.html</loc></url>
-<url><loc>https://bighippolabs.com/page-branola/privacy.html</loc></url>
-<url><loc>https://bighippolabs.com/page-cardio/support.html</loc></url>
-<url><loc>https://bighippolabs.com/page-cardio/privacy.html</loc></url>
-<url><loc>https://bighippolabs.com/multiple-timer/</loc></url>
-<url><loc>https://bighippolabs.com/multiple-timer/support.html</loc></url>
-<url><loc>https://bighippolabs.com/multiple-timer/privacy.html</loc></url>
+  <url><loc>https://bighippolabs.com/</loc></url>
+  <url><loc>https://bighippolabs.com/multiple-timer/</loc></url>
+  <url><loc>https://bighippolabs.com/multiple-timer/privacy.html</loc></url>
+  <url><loc>https://bighippolabs.com/multiple-timer/support.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-branola/</loc></url>
+  <url><loc>https://bighippolabs.com/page-branola/privacy.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-branola/support.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-cardio/</loc></url>
+  <url><loc>https://bighippolabs.com/page-cardio/privacy.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-cardio/support.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-ghostreader/</loc></url>
+  <url><loc>https://bighippolabs.com/page-ghostreader/privacy.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-ghostreader/terms.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-sonar/</loc></url>
+  <url><loc>https://bighippolabs.com/page-sonar/privacy.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-sonar/support.html</loc></url>
+  <url><loc>https://bighippolabs.com/page-sonar/terms.html</loc></url>
+  <url><loc>https://bighippolabs.com/support/</loc></url>
 </urlset>

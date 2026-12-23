@@ -1,39 +1,132 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Multiple Timer Support | BigHippo Labs</title>
-  <meta name="description" content="Help with Multiple Timer countdowns, boards, alarms, backups and restoring Multiple Timer Plus.">
-  <link rel="canonical" href="https://bighippolabs.com/multiple-timer/support.html">
-  <link rel="icon" href="assets/icon.png" type="image/png">
-  <link rel="stylesheet" href="/src/css/style.css">
-  <link rel="stylesheet" href="multiple-timer.css?v=1d802604e7c2">
-</head>
-<body class="multitimer-doc">
-  <a class="skip" href="#main">Skip to content</a>
-  <nav class="site-nav" aria-label="Main navigation">
-    <a class="wordmark" href="/"><img class="brand-icon" src="/src/images/hippo-mark.png" width="38" height="38" alt="">BigHippo Labs</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links" hidden>Menu</button>
-    <div id="site-links"><a href="index.html">Multiple Timer</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></div>
-  </nav>
-  <main id="main">
-    <a class="identity" href="index.html"><img src="assets/icon.png" width="48" height="48" alt="">Multiple Timer</a>
-    <h1>Multiple Timer support.</h1>
-    <p>For help, email <a href="mailto:support@bighippolabs.com?subject=Multiple%20Timer%20support">support@bighippolabs.com</a>. Include the app version, device model, iOS or iPadOS version, and a brief description of what happened. Avoid sharing private timer names or backup files unless you choose to include them for a specific support request.</p>
-    <h2>Getting started</h2>
-    <details open><summary>How do I set a timer?</summary><p>Drag the digits or ruler to set time in 30-second steps, or use a recent duration shortcut. Tap Start or the digits to run the countdown. To stop a flick, touch the wheel and adjust again.</p></details>
-    <details><summary>How can I run several timers?</summary><p>Start one timer, then select another timer in the dock or open Boards and start it there. Each timer has independent Pause and Resume controls. Reset restores that timer’s saved duration.</p></details>
-    <details><summary>How do I create or change a timer?</summary><p>Tap the plus button. Choose a timer type, set its duration where applicable, and tap Add timer or Add &amp; start. Customize lets you give it a name and configure available sound, color and delay choices. To edit a saved duration, open Boards, select Manage board and choose Edit timer. Reset a busy timer before changing its saved timing.</p></details>
-    <h2>Alarms and accessibility</h2>
-    <details><summary>Why does a timer say “In-app only”?</summary><p>Multiple Timer requests system alarm access when you start a supported timer. If permission is off or scheduling fails, the app can continue the countdown while open. Check Settings in Multiple Timer, enable System alarms for new starts, and review the app's permissions in your device settings. Start a new timer to test coverage. Do not rely on a locked-screen alert if the app reports in-app-only coverage.</p></details>
-    <details><summary>How can I reduce motion or use a simpler readout?</summary><p>Use your device’s Reduce Motion and Increase Contrast accessibility settings. Multiple Timer provides a plain high-contrast readout with Increase Contrast. Sound, haptics and keeping the screen awake are separate options under Multiple Timer Settings.</p></details>
-    <h2>Backups and purchases</h2>
-    <details><summary>How do I save or restore my timers?</summary><p>Open Settings → Backup &amp; restore and export a JSON backup to Files. Restoring replaces the current boards and history after confirmation, and imported timers start idle. Use Export data before last restore to retrieve the recovery copy if available. History can also be exported as CSV from Boards → History. Save a backup before removing the app or replacing its data.</p></details>
-    <details><summary>What does Multiple Timer Plus include?</summary><p>Silver and Butter are free. One optional purchase unlocks ten additional skins, including Chrome, Punch, Jelly, Dot Matrix and six other dial skins. All timer features and boards are free. To restore a purchase, use Restore Purchases in the Plus offer or Settings with the Apple Account used for purchase. Timer functionality and your saved boards remain available independently of the extra-material unlock.</p></details>
-    <details><summary>Where is my data stored?</summary><p>Timers, boards, settings and history are stored on your device. Backup and history exports are saved to the location you choose. Read the <a href="privacy.html">privacy policy</a> for more information.</p></details>
-  </main>
-  <footer><span>© 2026 BigHippo Labs</span><a href="index.html">Multiple Timer</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="mailto:support@bighippolabs.com">Contact</a></footer>
-  <script src="/src/js/main.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Multiple Timer Support · BigHippo Labs</title>
+    <meta
+      name="description"
+      content="Help with Multiple Timer countdowns, boards, alarms, backups and restoring Multiple Timer Plus."
+    />
+    <link rel="canonical" href="https://bighippolabs.com/multiple-timer/support.html" />
+    <meta property="og:title" content="Multiple Timer Support · BigHippo Labs" />
+    <meta
+      property="og:description"
+      content="Help with Multiple Timer countdowns, boards, alarms, backups and restoring Multiple Timer Plus."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bighippolabs.com/multiple-timer/support.html" />
+    <meta property="og:image" content="https://bighippolabs.com/src/images/hippo-mark.png" />
+    <link rel="stylesheet" href="/multiple-timer/font.css?v=ade148bbea3d" />
+    <link rel="stylesheet" href="/src/css/apps.css?v=bf15da38aa46" />
+    <link rel="icon" href="/src/images/hippo-small.png" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="/"
+          ><img src="/src/images/hippo-small.png" alt="" width="34" height="34" />BigHippo Labs</a
+        >
+        <nav class="nav" aria-label="Site"><a href="/">Apps</a><a href="/support/">Support</a></nav>
+      </header>
+      <main id="main">
+        <nav class="subnav" aria-label="Product">
+          <a href="/multiple-timer/">← Multiple Timer</a><a href="/multiple-timer/support.html">Support</a
+          ><a href="/multiple-timer/privacy.html">Privacy</a>
+        </nav>
+        <article class="legal">
+          <a class="identity" href="index.html"
+            ><img src="assets/icon.png" width="48" height="48" alt="" />Multiple Timer</a
+          >
+          <h1>Multiple Timer support.</h1>
+          <p>
+            For help, email
+            <a href="mailto:support@bighippolabs.com?subject=Multiple%20Timer%20support"
+              >support@bighippolabs.com</a
+            >. Include the app version, device model, iOS or iPadOS version, and a brief description of what
+            happened. Avoid sharing private timer names or backup files unless you choose to include them for
+            a specific support request.
+          </p>
+          <h2>Getting started</h2>
+          <details open>
+            <summary>How do I set a timer?</summary>
+            <p>
+              Drag the digits or ruler to set time in 30-second steps, or use a recent duration shortcut. Tap
+              Start or the digits to run the countdown. To stop a flick, touch the wheel and adjust again.
+            </p>
+          </details>
+          <details>
+            <summary>How can I run several timers?</summary>
+            <p>
+              Start one timer, then select another timer in the dock or open Boards and start it there. Each
+              timer has independent Pause and Resume controls. Reset restores that timer’s saved duration.
+            </p>
+          </details>
+          <details>
+            <summary>How do I create or change a timer?</summary>
+            <p>
+              Tap the plus button. Choose a timer type, set its duration where applicable, and tap Add timer
+              or Add &amp; start. Customize lets you give it a name and configure available sound, color and
+              delay choices. To edit a saved duration, open Boards, select Manage board and choose Edit timer.
+              Reset a busy timer before changing its saved timing.
+            </p>
+          </details>
+          <h2>Alarms and accessibility</h2>
+          <details>
+            <summary>Why does a timer say “In-app only”?</summary>
+            <p>
+              Multiple Timer requests system alarm access when you start a supported timer. If permission is
+              off or scheduling fails, the app can continue the countdown while open. Check Settings in
+              Multiple Timer, enable System alarms for new starts, and review the app's permissions in your
+              device settings. Start a new timer to test coverage. Do not rely on a locked-screen alert if the
+              app reports in-app-only coverage.
+            </p>
+          </details>
+          <details>
+            <summary>How can I reduce motion or use a simpler readout?</summary>
+            <p>
+              Use your device’s Reduce Motion and Increase Contrast accessibility settings. Multiple Timer
+              provides a plain high-contrast readout with Increase Contrast. Sound, haptics and keeping the
+              screen awake are separate options under Multiple Timer Settings.
+            </p>
+          </details>
+          <h2>Backups and purchases</h2>
+          <details>
+            <summary>How do I save or restore my timers?</summary>
+            <p>
+              Open Settings → Backup &amp; restore and export a JSON backup to Files. Restoring replaces the
+              current boards and history after confirmation, and imported timers start idle. Use Export data
+              before last restore to retrieve the recovery copy if available. History can also be exported as
+              CSV from Boards → History. Save a backup before removing the app or replacing its data.
+            </p>
+          </details>
+          <details>
+            <summary>What does Multiple Timer Plus include?</summary>
+            <p>
+              Silver and Butter are free. One optional purchase unlocks ten additional skins, including
+              Chrome, Punch, Jelly, Dot Matrix and six other dial skins. All timer features and boards are
+              free. To restore a purchase, use Restore Purchases in the Plus offer or Settings with the Apple
+              Account used for purchase. Timer functionality and your saved boards remain available
+              independently of the extra-material unlock.
+            </p>
+          </details>
+          <details>
+            <summary>Where is my data stored?</summary>
+            <p>
+              Timers, boards, settings and history are stored on your device. Backup and history exports are
+              saved to the location you choose. Read the <a href="privacy.html">privacy policy</a> for more
+              information.
+            </p>
+          </details>
+        </article>
+      </main>
+      <footer class="foot">
+        <span>© BigHippo Labs</span>
+        <div class="footlinks">
+          <a href="/support/">Support</a><a href="mailto:hello@bighippolabs.com">Contact</a>
+        </div>
+      </footer>
+    </div>
+  </body>
 </html>

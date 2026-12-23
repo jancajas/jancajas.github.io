@@ -4,9 +4,15 @@ Owner explicitly authorized this repository and public support/privacy preparati
 
 # BigHippo Labs project tracker
 
-Updated: 2026-10-31. Durable sources: [PROJECT_MEMORY.md](PROJECT_MEMORY.md).
+Updated: 2026-12-23. Durable sources: [PROJECT_MEMORY.md](PROJECT_MEMORY.md).
 
-## Current task
+## Five-app gallery — 23 December 2026
+
+- [x] Owner approved the white product gallery, shared app pages and support directory for publication. Added Grand Theft Cardio’s landing page and linked all five apps.
+- [x] Verified the Pages build locally at 320, 390, 768 and 1440 px across all 18 pages. Checked 383 internal references, screenshot enlargement, all 12 timer skins and the original text on all 11 help and legal pages.
+- [x] Included the support directory in the Pages build and listed all 18 pages in the sitemap. Retained both versioned workout source archives and the review video.
+
+## Previous release
 
 **Warm Editorial is live and verified.** Release `0b77f69` deployed successfully via GitHub Pages run 41169751610. HTTPS byte comparison passed 15/15 release resources. All three theme previews and the prior refinement source are preserved in GitHub. SEO/AI visibility work remains pending; no App Store changes.
 
